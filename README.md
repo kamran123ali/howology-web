@@ -45,9 +45,9 @@ On 60 simulated stuck-learner cases, a `gpt-4o` judge preferred the misconceptio
 
 | Member | Registration no. |
 |---|---|
-| Kamran Ali | [reg. no.] |
-| Romana | [reg. no.] |
-| Asawir | [reg. no.] |
+| Kamran Ali |
+| Romana |
+| Asawir |
 
 ## Licence
 
