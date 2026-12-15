@@ -1,0 +1,2217 @@
+{
+  "meta": {
+    "name": "HMQ-120",
+    "license": "CC BY 4.0",
+    "generatedAt": "2026-12-13T11:18:54.397Z",
+    "model": "gpt-4o-mini",
+    "topics": [
+      "Gravity and Falling Objects",
+      "Photosynthesis",
+      "States of Matter",
+      "The Water Cycle",
+      "Electric Circuits",
+      "Phases of the Moon"
+    ],
+    "levels": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "itemsPerCell": 5
+  },
+  "items": [
+    {
+      "id": "hmq-gravity-and-falling-objects-L1-1",
+      "type": "mcq",
+      "prompt": "What is the acceleration due to gravity on Earth?",
+      "options": [
+        "9.81 m/s²",
+        "9.81 km/s²",
+        "10 m/s²",
+        "9.0 m/s²"
+      ],
+      "answer": 0,
+      "explanation": "The acceleration due to gravity on Earth is approximately 9.81 m/s². The other options either use the wrong units or incorrect values.",
+      "difficulty": 1,
+      "skillTag": "gravity",
+      "misconceptions": [
+        null,
+        "confuses meters with kilometers",
+        "underestimates gravity",
+        "rounds gravity inaccurately"
+      ],
+      "topic": "Gravity and Falling Objects",
+      "level": 1
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L1-2",
+      "type": "trueFalse",
+      "prompt": "All objects fall at the same speed in a vacuum.",
+      "answer": true,
+      "explanation": "In a vacuum, where there is no air resistance, all objects fall at the same speed regardless of their mass. This contrasts with falling objects in air, where lighter objects may fall slower due to air resistance.",
+      "difficulty": 1,
+      "skillTag": "falling objects",
+      "misconceptions": [
+        null,
+        "believes heavier objects fall faster in all conditions"
+      ],
+      "topic": "Gravity and Falling Objects",
+      "level": 1
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L1-3",
+      "type": "mcq",
+      "prompt": "Which of the following objects will fall slower due to air resistance?",
+      "options": [
+        "A feather",
+        "A rock",
+        "A bowling ball",
+        "A metal ball"
+      ],
+      "answer": 0,
+      "explanation": "A feather will fall slower due to air resistance because of its light weight and large surface area compared to its mass. The other objects are denser and will fall faster in air.",
+      "difficulty": 1,
+      "skillTag": "falling objects",
+      "misconceptions": [
+        null,
+        "thinks all objects fall at the same rate",
+        "underestimates air resistance",
+        "confuses weight with falling speed"
+      ],
+      "topic": "Gravity and Falling Objects",
+      "level": 1
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L1-4",
+      "type": "mcq",
+      "prompt": "Which of the following best describes gravity?",
+      "options": [
+        "A force that pushes objects away",
+        "A force that attracts objects toward each other",
+        "A force that only affects heavy objects",
+        "A force that changes the shape of objects"
+      ],
+      "answer": 1,
+      "explanation": "Gravity is defined as a force that attracts objects toward each other. The other options either mischaracterize gravity or limit its effects incorrectly.",
+      "difficulty": 1,
+      "skillTag": "gravity",
+      "topic": "Gravity and Falling Objects",
+      "level": 1
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L1-5",
+      "type": "fill",
+      "prompt": "When an object is in free fall, it is only influenced by ___.",
+      "blanks": [
+        "gravity"
+      ],
+      "answer": [
+        "gravity"
+      ],
+      "explanation": "In free fall, the only force acting on an object is gravity, assuming air resistance is negligible.",
+      "difficulty": 1,
+      "skillTag": "falling objects",
+      "topic": "Gravity and Falling Objects",
+      "level": 1
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L2-1",
+      "type": "mcq",
+      "prompt": "During free fall, which of the following forces are negligible?",
+      "options": [
+        "Air resistance",
+        "Gravitational force",
+        "Frictional force",
+        "Magnetic force"
+      ],
+      "answer": 0,
+      "explanation": "During free fall, air resistance is negligible when an object is falling in a vacuum, allowing gravity to be the only significant force acting on it. Gravitational and magnetic forces do not apply here, while friction is also negligible in free fall.",
+      "difficulty": 2,
+      "skillTag": "gravity",
+      "misconceptions": [
+        null,
+        "gravitational force is negligible during free fall",
+        "friction always acts on falling objects",
+        "magnetic forces influence falling objects"
+      ],
+      "topic": "Gravity and Falling Objects",
+      "level": 2
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L2-2",
+      "type": "mcq",
+      "prompt": "When an object is in free fall, what is the only force acting on it?",
+      "options": [
+        "Frictional force",
+        "Gravitational force",
+        "Air resistance",
+        "Tension force"
+      ],
+      "answer": 1,
+      "explanation": "In free fall, the only force acting on the object is the gravitational force. Frictional force and air resistance act against motion, while tension force is exerted through a string or rope.",
+      "difficulty": 2,
+      "skillTag": "gravity",
+      "topic": "Gravity and Falling Objects",
+      "level": 2
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L2-3",
+      "type": "trueFalse",
+      "prompt": "An object in free fall accelerates downward at 9.81 m/s² on Earth.",
+      "answer": true,
+      "explanation": "On Earth, all objects in free fall accelerate toward the ground at approximately 9.81 m/s² due to gravity. Some may mistakenly believe that the acceleration varies based on mass.",
+      "difficulty": 2,
+      "skillTag": "gravity",
+      "topic": "Gravity and Falling Objects",
+      "level": 2
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L2-4",
+      "type": "fill",
+      "prompt": "An object dropped from a height of ___ meters will take ___ seconds to reach the ground if we ignore air resistance.",
+      "blanks": [
+        "20",
+        "2"
+      ],
+      "answer": [
+        "20",
+        "2"
+      ],
+      "explanation": "Using the formula t = sqrt(2h/g), where h is 20 meters and g is 9.81 m/s², the time calculated is approximately 2 seconds. Mistakes often arise from miscalculating the height or not applying the formula correctly.",
+      "difficulty": 2,
+      "skillTag": "gravity",
+      "topic": "Gravity and Falling Objects",
+      "level": 2
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L2-5",
+      "type": "mcq",
+      "prompt": "If a feather and a hammer are dropped from the same height in a vacuum, which will hit the ground first?",
+      "options": [
+        "The feather",
+        "The hammer",
+        "Both will hit at the same time",
+        "It depends on their masses"
+      ],
+      "answer": 2,
+      "explanation": "In a vacuum, both objects will hit the ground at the same time because there is no air resistance acting on them. Some might think that the hammer, being heavier, would fall faster, which is incorrect.",
+      "difficulty": 2,
+      "skillTag": "gravity",
+      "topic": "Gravity and Falling Objects",
+      "level": 2
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L3-1",
+      "type": "mcq",
+      "prompt": "A ball is dropped from a height of 20 meters. Neglecting air resistance, how long will it take to hit the ground? Use the formula t = √(2h/g), where g is 9.81 m/s².",
+      "options": [
+        "2 seconds",
+        "1 second",
+        "4 seconds",
+        "3 seconds"
+      ],
+      "answer": 0,
+      "explanation": "Using the formula, t = √(2*20/9.81) gives approximately 2 seconds. Choosing 1 second underestimates the time of fall, while 4 seconds overestimates it.",
+      "difficulty": 3,
+      "skillTag": "kinematics",
+      "misconceptions": [
+        null,
+        "the time is shorter than it is",
+        "the time is much longer",
+        "the time is longer than it is"
+      ],
+      "topic": "Gravity and Falling Objects",
+      "level": 3
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L3-2",
+      "type": "mcq",
+      "prompt": "If an object is thrown upward at an initial velocity of 15 m/s, how high will it rise before falling back down? Use the formula h = v²/(2g).",
+      "options": [
+        "11.5 meters",
+        "11.2 meters",
+        "10.5 meters",
+        "12.0 meters"
+      ],
+      "answer": 0,
+      "explanation": "Plugging the values into the formula h = (15²)/(2*9.81) gives approximately 11.5 meters. The mistake of choosing 12.0 meters may come from a rounding error or misunderstanding the formula's application.",
+      "difficulty": 3,
+      "skillTag": "gravity",
+      "misconceptions": [
+        null,
+        "miscalculated height",
+        "confused with falling speed",
+        "used wrong formula"
+      ],
+      "topic": "Gravity and Falling Objects",
+      "level": 3
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L3-3",
+      "type": "trueFalse",
+      "prompt": "In a vacuum, a feather and a hammer dropped from the same height will hit the ground at the same time.",
+      "answer": true,
+      "explanation": "In a vacuum, there is no air resistance, so both objects accelerate at the same rate due to gravity, leading them to land simultaneously. The misconception that they fall at different rates stems from the effects of air resistance on Earth.",
+      "difficulty": 3,
+      "skillTag": "gravity",
+      "topic": "Gravity and Falling Objects",
+      "level": 3
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L3-4",
+      "type": "mcq",
+      "prompt": "A skydiver jumps from a plane and accelerates until reaching terminal velocity. What causes this terminal velocity?",
+      "options": [
+        "Increasing gravitational force",
+        "Decreasing air resistance",
+        "Equilibrium of gravitational force and air resistance",
+        "Continuous acceleration due to gravity"
+      ],
+      "answer": 2,
+      "explanation": "Terminal velocity occurs when the force of gravity equals the air resistance acting on the skydiver, resulting in no further acceleration. The misconception that gravitational force keeps increasing ignores the balance of forces at terminal velocity.",
+      "difficulty": 3,
+      "skillTag": "gravity",
+      "topic": "Gravity and Falling Objects",
+      "level": 3
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L3-5",
+      "type": "fill",
+      "prompt": "When an object is in free fall, it experiences a constant acceleration due to gravity of approximately __ m/s² near the Earth's surface.",
+      "blanks": [
+        "9.81"
+      ],
+      "answer": [
+        "9.81"
+      ],
+      "explanation": "The acceleration due to gravity near Earth's surface is approximately 9.81 m/s², which is a fundamental constant in physics. Failing to recall this number can lead to incorrect calculations in free fall scenarios.",
+      "difficulty": 3,
+      "skillTag": "gravity",
+      "topic": "Gravity and Falling Objects",
+      "level": 3
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L4-1",
+      "type": "trueFalse",
+      "prompt": "An object in free fall accelerates at a rate of 9.81 m/s² regardless of its mass.",
+      "answer": true,
+      "explanation": "This statement is true because the acceleration due to gravity is constant at 9.81 m/s² near the Earth's surface, independent of the object's mass. A common misconception is that heavier objects fall faster, which is incorrect.",
+      "difficulty": 4,
+      "skillTag": "gravity",
+      "misconceptions": [
+        null,
+        "Heavier objects fall faster than lighter ones"
+      ],
+      "topic": "Gravity and Falling Objects",
+      "level": 4
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L4-2",
+      "type": "trueFalse",
+      "prompt": "Objects in free fall experience only the force of gravity.",
+      "answer": true,
+      "explanation": "In free fall, the only significant force acting on an object is gravity, which causes it to accelerate downwards. Some learners incorrectly believe that other forces, like air resistance, affect free-falling objects.",
+      "difficulty": 4,
+      "skillTag": "eval.gravity-and-falling-objects",
+      "misconceptions": [
+        null,
+        "Air resistance is also a significant force in free fall."
+      ],
+      "topic": "Gravity and Falling Objects",
+      "level": 4
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L4-3",
+      "type": "mcq",
+      "prompt": "Two balls are dropped from a height: one is solid and heavy, and the other is hollow and light. Which will hit the ground first if dropped in a vacuum?",
+      "options": [
+        "The solid ball will hit first.",
+        "The hollow ball will hit first.",
+        "Both will hit at the same time.",
+        "It depends on their shape."
+      ],
+      "answer": 2,
+      "explanation": "In a vacuum, both balls will hit the ground at the same time because air resistance is absent, demonstrating that mass and shape do not affect the rate of fall under gravity. The misunderstanding that shape influences fall time arises from experiences in air.",
+      "difficulty": 4,
+      "skillTag": "eval.gravity-and-falling-objects",
+      "misconceptions": [
+        "Heavier objects fall faster in air.",
+        "Hollow objects fall slower than solid ones.",
+        null,
+        "Shape affects falling speed in a vacuum."
+      ],
+      "topic": "Gravity and Falling Objects",
+      "level": 4
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L4-4",
+      "type": "mcq",
+      "prompt": "A rock and a feather are dropped from the same height in a vacuum. Which statement accurately describes their fall?",
+      "options": [
+        "Both hit the ground at the same time.",
+        "The rock hits the ground first due to its mass.",
+        "The feather floats down more slowly because it is lighter.",
+        "The rock falls faster due to more gravity acting on it."
+      ],
+      "answer": 0,
+      "explanation": "In a vacuum, there is no air resistance, so both the rock and the feather fall at the same rate due to gravity, which is 9.81 m/s². The misconception that mass affects the rate of fall arises from experiences in air where lighter objects are slowed by drag.",
+      "difficulty": 4,
+      "skillTag": "gravity",
+      "misconceptions": [
+        null,
+        "heavier objects fall faster",
+        "lighter objects float down",
+        "more mass means faster fall"
+      ],
+      "topic": "Gravity and Falling Objects",
+      "level": 4
+    },
+    {
+      "id": "hmq-gravity-and-falling-objects-L4-5",
+      "type": "trueFalse",
+      "prompt": "An object will fall faster if it is dropped from a greater height, assuming no air resistance.",
+      "answer": true,
+      "explanation": "An object dropped from a greater height will have more time to accelerate due to gravity (9.81 m/s²), resulting in a greater speed when it reaches the ground. The misconception is that the initial height doesn't affect the final speed.",
+      "difficulty": 4,
+      "skillTag": "kinematics",
+      "misconceptions": [
+        null,
+        "height does not affect fall speed"
+      ],
+      "topic": "Gravity and Falling Objects",
+      "level": 4
+    },
+    {
+      "id": "hmq-photosynthesis-L1-1",
+      "type": "trueFalse",
+      "prompt": "True or False: Chlorophyll is the pigment that gives plants their green color and helps in photosynthesis.",
+      "answer": true,
+      "explanation": "Chlorophyll absorbs light, primarily in the blue and red wavelengths, which is why plants appear green. Some may confuse chlorophyll with other pigments that do not play a role in photosynthesis.",
+      "difficulty": 1,
+      "skillTag": "photosynthesis",
+      "misconceptions": [
+        null,
+        "chlorophyll is not involved in photosynthesis"
+      ],
+      "topic": "Photosynthesis",
+      "level": 1
+    },
+    {
+      "id": "hmq-photosynthesis-L1-2",
+      "type": "mcq",
+      "prompt": "What is one of the products of photosynthesis?",
+      "options": [
+        "Oxygen",
+        "Carbon Dioxide",
+        "Nitrogen",
+        "Glucose"
+      ],
+      "answer": 0,
+      "explanation": "Oxygen is released as a byproduct of photosynthesis, while glucose is produced as a primary product. Carbon dioxide is a reactant, and nitrogen is not involved in the process.",
+      "difficulty": 1,
+      "skillTag": "photosynthesis",
+      "misconceptions": [
+        null,
+        "carbon dioxide is a product",
+        "nitrogen is needed for photosynthesis",
+        "glucose is not produced"
+      ],
+      "topic": "Photosynthesis",
+      "level": 1
+    },
+    {
+      "id": "hmq-photosynthesis-L1-3",
+      "type": "mcq",
+      "prompt": "Which pigment is primarily responsible for capturing light during photosynthesis?",
+      "options": [
+        "Chlorophyll",
+        "Carotene",
+        "Xanthophyll",
+        "Melanin"
+      ],
+      "answer": 0,
+      "explanation": "Chlorophyll is the pigment that absorbs sunlight for photosynthesis. Carotene and xanthophyll are accessory pigments that assist but do not capture light directly. Melanin is unrelated to photosynthesis.",
+      "difficulty": 1,
+      "skillTag": "photosynthesis",
+      "misconceptions": [
+        null,
+        "captures light in plants",
+        "captures light in plants",
+        "involved in photosynthesis"
+      ],
+      "topic": "Photosynthesis",
+      "level": 1
+    },
+    {
+      "id": "hmq-photosynthesis-L1-4",
+      "type": "mcq",
+      "prompt": "Where does photosynthesis occur in plant cells?",
+      "options": [
+        "In the mitochondria",
+        "In the nucleus",
+        "In the chloroplasts",
+        "In the cell membrane"
+      ],
+      "answer": 2,
+      "explanation": "Photosynthesis occurs in the chloroplasts, which contain chlorophyll. Mitochondria are involved in respiration, the nucleus contains genetic material, and the cell membrane is the outer layer of the cell.",
+      "difficulty": 1,
+      "skillTag": "photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 1
+    },
+    {
+      "id": "hmq-photosynthesis-L1-5",
+      "type": "fill",
+      "prompt": "Photosynthesis converts light energy into chemical energy in the form of ___.",
+      "blanks": [
+        "glucose"
+      ],
+      "answer": [
+        "glucose"
+      ],
+      "explanation": "Photosynthesis transforms light energy into chemical energy stored as glucose, which is used by plants for energy. Some might confuse this with other energy forms like ATP.",
+      "difficulty": 1,
+      "skillTag": "photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 1
+    },
+    {
+      "id": "hmq-photosynthesis-L2-1",
+      "type": "mcq",
+      "prompt": "A plant receives sunlight and uses it to convert carbon dioxide and water into glucose and oxygen. What is this process called?",
+      "options": [
+        "Respiration",
+        "Photosynthesis",
+        "Fermentation",
+        "Transpiration"
+      ],
+      "answer": 1,
+      "explanation": "The correct answer is photosynthesis, which is the process where plants use light energy to synthesize glucose. Respiration is the reverse process, fermentation occurs in anaerobic conditions, and transpiration is the release of water vapor.",
+      "difficulty": 2,
+      "skillTag": "photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 2
+    },
+    {
+      "id": "hmq-photosynthesis-L2-2",
+      "type": "mcq",
+      "prompt": "During photosynthesis, which gas is absorbed by plants?",
+      "options": [
+        "Oxygen",
+        "Carbon Dioxide",
+        "Nitrogen",
+        "Methane"
+      ],
+      "answer": 1,
+      "explanation": "Plants absorb carbon dioxide during photosynthesis to produce glucose and oxygen. Oxygen is released as a byproduct, while nitrogen and methane are not directly involved in this process.",
+      "difficulty": 2,
+      "skillTag": "photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 2
+    },
+    {
+      "id": "hmq-photosynthesis-L2-3",
+      "type": "trueFalse",
+      "prompt": "Photosynthesis occurs in the chloroplasts of plant cells.",
+      "answer": true,
+      "explanation": "This statement is true because chloroplasts contain chlorophyll, which captures light energy for photosynthesis. The misconception here might be that photosynthesis occurs in other cell parts, which is incorrect.",
+      "difficulty": 2,
+      "skillTag": "photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 2
+    },
+    {
+      "id": "hmq-photosynthesis-L2-4",
+      "type": "fill",
+      "prompt": "In photosynthesis, light energy is converted into _________ energy stored in carbohydrates.",
+      "blanks": [
+        "chemical"
+      ],
+      "answer": [
+        "chemical"
+      ],
+      "explanation": "The correct answer is 'chemical', as photosynthesis converts light energy into chemical energy, which is stored in glucose molecules. A common misconception is that energy is simply stored as light.",
+      "difficulty": 2,
+      "skillTag": "photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 2
+    },
+    {
+      "id": "hmq-photosynthesis-L2-5",
+      "type": "mcq",
+      "prompt": "Which of the following is a product of photosynthesis?",
+      "options": [
+        "Glucose",
+        "Carbon Dioxide",
+        "Water",
+        "Heat"
+      ],
+      "answer": 0,
+      "explanation": "Glucose is a product of photosynthesis, produced when plants convert carbon dioxide and water using sunlight. Carbon dioxide and water are reactants, while heat is not a direct product of this process.",
+      "difficulty": 2,
+      "skillTag": "photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 2
+    },
+    {
+      "id": "hmq-photosynthesis-L3-1",
+      "type": "mcq",
+      "prompt": "A plant is placed in a dark room for 48 hours. What is the expected effect on its photosynthesis? ",
+      "options": [
+        "Photosynthesis will completely stop.",
+        "Photosynthesis will continue at the same rate.",
+        "Photosynthesis will slow down significantly.",
+        "Photosynthesis will increase due to stress."
+      ],
+      "answer": 0,
+      "explanation": "Photosynthesis relies on light for energy. In darkness, the process halts, as light is essential for converting carbon dioxide and water into glucose and oxygen. The misconception that it can continue at the same rate ignores this fundamental requirement.",
+      "difficulty": 3,
+      "skillTag": "Photosynthesis",
+      "misconceptions": [
+        null,
+        "Plants can photosynthesize without light.",
+        "Photosynthesis slows but doesn't stop.",
+        "Stress increases photosynthesis."
+      ],
+      "topic": "Photosynthesis",
+      "level": 3
+    },
+    {
+      "id": "hmq-photosynthesis-L3-2",
+      "type": "trueFalse",
+      "prompt": "Chlorophyll is responsible for absorbing sunlight during photosynthesis.",
+      "answer": true,
+      "explanation": "Chlorophyll, the green pigment in plants, captures light energy, primarily in the blue and red wavelengths, which is crucial for photosynthesis. A common misconception is that all pigments absorb sunlight equally, but chlorophyll's specific absorption spectrum makes it essential for this process.",
+      "difficulty": 3,
+      "skillTag": "Photosynthesis",
+      "misconceptions": [
+        null,
+        "All pigments absorb sunlight equally."
+      ],
+      "topic": "Photosynthesis",
+      "level": 3
+    },
+    {
+      "id": "hmq-photosynthesis-L3-3",
+      "type": "mcq",
+      "prompt": "During photosynthesis, which two main products are generated?",
+      "options": [
+        "Oxygen and glucose",
+        "Carbon dioxide and glucose",
+        "Water and glucose",
+        "Oxygen and carbon dioxide"
+      ],
+      "answer": 0,
+      "explanation": "Photosynthesis produces glucose and oxygen as products. The second option confuses reactants with products, while the third option mistakenly includes water, which is a reactant, not a product.",
+      "difficulty": 3,
+      "skillTag": "photosynthesis",
+      "misconceptions": [
+        null,
+        "carbon dioxide is a product of photosynthesis",
+        "water is produced during photosynthesis",
+        "carbon dioxide is generated along with oxygen"
+      ],
+      "topic": "Photosynthesis",
+      "level": 3
+    },
+    {
+      "id": "hmq-photosynthesis-L3-4",
+      "type": "fill",
+      "prompt": "During photosynthesis, carbon dioxide and water are converted into glucose and ___.",
+      "blanks": [
+        "oxygen"
+      ],
+      "answer": [
+        "oxygen"
+      ],
+      "explanation": "Photosynthesis produces glucose, which serves as food for plants, and oxygen, released as a byproduct. The misconception that glucose is the only product overlooks the importance of oxygen for the atmosphere.",
+      "difficulty": 3,
+      "skillTag": "Photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 3
+    },
+    {
+      "id": "hmq-photosynthesis-L3-5",
+      "type": "order",
+      "prompt": "Put the stages of photosynthesis in order.",
+      "options": [
+        "Light-dependent reactions",
+        "Calvin cycle",
+        "Electron transport chain",
+        "ATP synthesis"
+      ],
+      "answer": [
+        "Light-dependent reactions",
+        "Electron transport chain",
+        "ATP synthesis",
+        "Calvin cycle"
+      ],
+      "explanation": "The light-dependent reactions capture sunlight and produce ATP and NADPH, followed by the electron transport chain, which further processes these products, and finally, the Calvin cycle uses ATP and NADPH to synthesize glucose. Misunderstanding the sequence can lead to conflating reactions that happen simultaneously.",
+      "difficulty": 4,
+      "skillTag": "Photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 3
+    },
+    {
+      "id": "hmq-photosynthesis-L4-1",
+      "type": "mcq",
+      "prompt": "During a study, researchers compare two types of plants: one that performs C3 photosynthesis and another that performs CAM photosynthesis. They observe that the CAM plant shows higher efficiency in arid conditions. Which two key mechanisms contribute to this difference?",
+      "options": [
+        "Stomatal closure during the day and storage of malate",
+        "Higher chlorophyll content and increased light absorption",
+        "More efficient light reactions and faster ATP synthesis",
+        "Increased water use and greater carbon fixation at night"
+      ],
+      "answer": 0,
+      "explanation": "CAM plants adapt to arid conditions by closing their stomata during the day to reduce water loss and storing malate for use during the day. The other options incorrectly suggest mechanisms that do not directly relate to the efficiency of CAM photosynthesis in dry environments.",
+      "difficulty": 4,
+      "skillTag": "Photosynthesis",
+      "misconceptions": [
+        null,
+        "Higher chlorophyll leads to better water use",
+        "Light reactions determine the efficiency of all plants",
+        "Water use is not a factor in photosynthesis efficiency"
+      ],
+      "topic": "Photosynthesis",
+      "level": 4
+    },
+    {
+      "id": "hmq-photosynthesis-L4-2",
+      "type": "trueFalse",
+      "prompt": "In the process of photosynthesis, oxygen is produced as a byproduct of splitting water molecules.",
+      "answer": true,
+      "explanation": "Oxygen is indeed produced from the photolysis of water during the light-dependent reactions of photosynthesis. This process provides the necessary electrons for the conversion of light energy into chemical energy. A misconception is that oxygen is produced from carbon dioxide instead of water.",
+      "difficulty": 4,
+      "skillTag": "eval.photosynthesis",
+      "misconceptions": [
+        null,
+        "Oxygen is produced from carbon dioxide instead of water."
+      ],
+      "topic": "Photosynthesis",
+      "level": 4
+    },
+    {
+      "id": "hmq-photosynthesis-L4-3",
+      "type": "mcq",
+      "prompt": "A group of students conducts an experiment to measure the rate of photosynthesis in two different plants under varying light intensities. They find that one plant produces more oxygen at higher light intensities, while the other shows little change. Which two factors are most likely affecting the photosynthesis rate in these plants?",
+      "options": [
+        "Chlorophyll concentration and temperature",
+        "Light intensity and chlorophyll concentration",
+        "Water availability and temperature",
+        "Carbon dioxide levels and light intensity"
+      ],
+      "answer": 1,
+      "explanation": "The rate of photosynthesis is influenced by light intensity and chlorophyll concentration, as more light can boost the reaction rate if chlorophyll is present to capture it. The other options confuse different factors; for instance, while water availability is important, it does not directly affect the immediate response to light intensity.",
+      "difficulty": 4,
+      "skillTag": "Photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 4
+    },
+    {
+      "id": "hmq-photosynthesis-L4-4",
+      "type": "trueFalse",
+      "prompt": "In a controlled environment, increasing the carbon dioxide concentration will always lead to an increase in the rate of photosynthesis.",
+      "answer": false,
+      "explanation": "While increased carbon dioxide can enhance photosynthesis, it only does so up to a certain point. Eventually, other factors like light intensity or temperature become limiting, which can prevent further increases in the photosynthesis rate. The misconception here is that students may think carbon dioxide is the sole factor affecting the process.",
+      "difficulty": 4,
+      "skillTag": "Photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 4
+    },
+    {
+      "id": "hmq-photosynthesis-L4-5",
+      "type": "mcq",
+      "prompt": "A researcher is analyzing the light-dependent reactions of photosynthesis. She notes that ATP and NADPH are produced in these reactions. If she decreases the light intensity, which of the following outcomes is expected?",
+      "options": [
+        "Increased production of glucose in the Calvin cycle",
+        "Decreased production of ATP and NADPH",
+        "Increased oxygen release",
+        "No effect on the photosynthesis rate"
+      ],
+      "answer": 1,
+      "explanation": "Lower light intensity directly reduces the energy available for the light-dependent reactions, leading to decreased production of ATP and NADPH, which are crucial for the Calvin cycle. The other options misinterpret the relationship between light intensity and photosynthesis products.",
+      "difficulty": 4,
+      "skillTag": "Photosynthesis",
+      "topic": "Photosynthesis",
+      "level": 4
+    },
+    {
+      "id": "hmq-states-of-matter-L1-1",
+      "type": "mcq",
+      "prompt": "Which state of matter has a definite shape and volume?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Plasma"
+      ],
+      "answer": 0,
+      "explanation": "A solid has a definite shape and volume because its particles are closely packed and vibrate in place. Liquids take the shape of their container, gases fill the entire space available, and plasma consists of charged particles without a definite shape or volume.",
+      "difficulty": 1,
+      "skillTag": "states of matter",
+      "misconceptions": [
+        null,
+        "liquids have a fixed shape",
+        "gases have a fixed volume",
+        "plasma is a solid"
+      ],
+      "topic": "States of Matter",
+      "level": 1
+    },
+    {
+      "id": "hmq-states-of-matter-L1-2",
+      "type": "mcq",
+      "prompt": "What state of matter has a definite shape and volume?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Plasma"
+      ],
+      "answer": 0,
+      "explanation": "Solids have a definite shape and volume because their particles are closely packed and vibrate in place. Liquids take the shape of their container, gases have no definite shape or volume, and plasma consists of ionized gases.",
+      "difficulty": 1,
+      "skillTag": "Matter",
+      "misconceptions": [
+        null,
+        "Liquids have a definite shape.",
+        "Gases have a definite volume.",
+        "Plasma is a solid."
+      ],
+      "topic": "States of Matter",
+      "level": 1
+    },
+    {
+      "id": "hmq-states-of-matter-L1-3",
+      "type": "trueFalse",
+      "prompt": "A liquid has a fixed shape and takes the shape of its container.",
+      "answer": false,
+      "explanation": "A liquid does not have a fixed shape; it takes the shape of its container while maintaining a fixed volume. Solids have a fixed shape.",
+      "difficulty": 1,
+      "skillTag": "states of matter",
+      "topic": "States of Matter",
+      "level": 1
+    },
+    {
+      "id": "hmq-states-of-matter-L1-4",
+      "type": "mcq",
+      "prompt": "What is the state of matter that consists of charged particles?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Plasma"
+      ],
+      "answer": 3,
+      "explanation": "Plasma is a state of matter made up of charged particles, often found in stars. Solids, liquids, and gases consist of neutral particles.",
+      "difficulty": 1,
+      "skillTag": "states of matter",
+      "topic": "States of Matter",
+      "level": 1
+    },
+    {
+      "id": "hmq-states-of-matter-L1-5",
+      "type": "mcq",
+      "prompt": "Which state of matter has particles that are far apart and move freely?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Plasma"
+      ],
+      "answer": 2,
+      "explanation": "In a gas, particles are far apart and move freely, allowing them to fill the entire volume of their container. Solids have tightly packed particles, while liquids have particles that are close together but can flow.",
+      "difficulty": 1,
+      "skillTag": "states of matter",
+      "topic": "States of Matter",
+      "level": 1
+    },
+    {
+      "id": "hmq-states-of-matter-L2-1",
+      "type": "mcq",
+      "prompt": "What happens to the molecules of a solid as it is heated?",
+      "options": [
+        "They move faster and spread apart",
+        "They slow down and come closer",
+        "They remain stationary",
+        "They turn into a gas instantly"
+      ],
+      "answer": 0,
+      "explanation": "As a solid is heated, its molecules gain energy, causing them to move faster and eventually spread apart, leading to a phase change. The other options incorrectly describe the behavior of molecules during heating.",
+      "difficulty": 2,
+      "skillTag": "States of Matter",
+      "misconceptions": [
+        null,
+        "Heating makes molecules slow down",
+        "Molecules do not move in solids",
+        "Heating instantly turns solids to gas"
+      ],
+      "topic": "States of Matter",
+      "level": 2
+    },
+    {
+      "id": "hmq-states-of-matter-L2-2",
+      "type": "mcq",
+      "prompt": "A substance is made up of tightly packed particles that vibrate but do not move freely. What state of matter is it in?",
+      "options": [
+        "Liquid",
+        "Gas",
+        "Solid",
+        "Plasma"
+      ],
+      "answer": 2,
+      "explanation": "A solid has tightly packed particles that can only vibrate in place. Liquids have more mobile particles, gases have widely spaced particles that move freely, and plasma consists of charged particles.",
+      "difficulty": 2,
+      "skillTag": "States of Matter",
+      "topic": "States of Matter",
+      "level": 2
+    },
+    {
+      "id": "hmq-states-of-matter-L2-3",
+      "type": "trueFalse",
+      "prompt": "True or False: Gases have a definite shape and volume.",
+      "answer": false,
+      "explanation": "Gases do not have a definite shape or volume; they expand to fill their container. Solids have a definite shape and volume, while liquids have a definite volume but take the shape of their container.",
+      "difficulty": 2,
+      "skillTag": "States of Matter",
+      "topic": "States of Matter",
+      "level": 2
+    },
+    {
+      "id": "hmq-states-of-matter-L2-4",
+      "type": "mcq",
+      "prompt": "When a solid is heated, it can change into a liquid. What is this process called?",
+      "options": [
+        "Evaporation",
+        "Condensation",
+        "Melting",
+        "Sublimation"
+      ],
+      "answer": 2,
+      "explanation": "The process of a solid turning into a liquid upon heating is called melting. Evaporation refers to the transition from liquid to gas, condensation is the reverse, and sublimation is when a solid directly turns into a gas.",
+      "difficulty": 2,
+      "skillTag": "States of Matter",
+      "topic": "States of Matter",
+      "level": 2
+    },
+    {
+      "id": "hmq-states-of-matter-L2-5",
+      "type": "fill",
+      "prompt": "When a liquid turns into a gas, it is called ___.",
+      "blanks": [
+        "___"
+      ],
+      "answer": [
+        "Evaporation"
+      ],
+      "explanation": "The process of a liquid becoming a gas is known as evaporation. This occurs when liquid particles gain enough energy to overcome intermolecular forces and escape into the air.",
+      "difficulty": 2,
+      "skillTag": "States of Matter",
+      "topic": "States of Matter",
+      "level": 2
+    },
+    {
+      "id": "hmq-states-of-matter-L3-1",
+      "type": "mcq",
+      "prompt": "When ice melts into water, which two states of matter are involved in this phase change?",
+      "options": [
+        "Solid and Liquid",
+        "Liquid and Gas",
+        "Gas and Solid",
+        "Solid and Plasma"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is 'Solid and Liquid', as ice is a solid that transitions to liquid water when it melts. The other options confuse the states involved in melting, as gas or plasma are not part of this specific phase change.",
+      "difficulty": 3,
+      "skillTag": "states of matter",
+      "misconceptions": [
+        null,
+        "liquid turns into gas during melting",
+        "gas is involved in melting",
+        "plasma is a state in melting"
+      ],
+      "topic": "States of Matter",
+      "level": 3
+    },
+    {
+      "id": "hmq-states-of-matter-L3-2",
+      "type": "trueFalse",
+      "prompt": "When water vapor condenses into liquid water, it releases energy.",
+      "answer": true,
+      "explanation": "This statement is true. The process of condensation involves water vapor losing energy as it transitions to a liquid state, which is often felt as heat being released. A common misconception is that energy is always absorbed during phase changes.",
+      "difficulty": 3,
+      "skillTag": "phase transitions",
+      "misconceptions": [
+        null,
+        "energy is absorbed during condensation"
+      ],
+      "topic": "States of Matter",
+      "level": 3
+    },
+    {
+      "id": "hmq-states-of-matter-L3-3",
+      "type": "mcq",
+      "prompt": "In which state of matter do particles have the least amount of kinetic energy?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Plasma"
+      ],
+      "answer": 0,
+      "explanation": "Particles in a solid have the least amount of kinetic energy compared to liquids and gases, which allows them to maintain a fixed shape. The misconception that liquids have less kinetic energy than solids is common, leading to confusion about particle movement.",
+      "difficulty": 3,
+      "skillTag": "properties of matter",
+      "misconceptions": [
+        null,
+        "liquids have less kinetic energy than solids",
+        "gases have the least energy",
+        "plasma has less energy than solids"
+      ],
+      "topic": "States of Matter",
+      "level": 3
+    },
+    {
+      "id": "hmq-states-of-matter-L3-4",
+      "type": "fill",
+      "prompt": "During the process of _________, a solid directly transforms into a gas without becoming a liquid.",
+      "blanks": [
+        "sublimation"
+      ],
+      "answer": [
+        "sublimation"
+      ],
+      "explanation": "The correct term is 'sublimation', which describes the direct transition from solid to gas, bypassing the liquid state. Confusing sublimation with melting is a common error, where one thinks solids must first become liquids before becoming gases.",
+      "difficulty": 3,
+      "skillTag": "states of matter",
+      "topic": "States of Matter",
+      "level": 3
+    },
+    {
+      "id": "hmq-states-of-matter-L3-5",
+      "type": "mcq",
+      "prompt": "Which of the following describes a physical change associated with a state of matter?",
+      "options": [
+        "Burning wood",
+        "Rust forming on iron",
+        "Dissolving sugar in water",
+        "Baking bread"
+      ],
+      "answer": 2,
+      "explanation": "Dissolving sugar in water is a physical change where sugar transitions from solid to a dissolved state in liquid without changing its chemical structure. The other options involve chemical changes where new substances are formed, which is a common confusion.",
+      "difficulty": 3,
+      "skillTag": "phase transitions",
+      "topic": "States of Matter",
+      "level": 3
+    },
+    {
+      "id": "hmq-states-of-matter-L4-1",
+      "type": "mcq",
+      "prompt": "A scientist observes that when solid ice is heated, it melts into liquid water, then boils into steam. Which two concepts best explain the transitions between these states of matter?",
+      "options": [
+        "Kinetic energy and intermolecular forces",
+        "Density and temperature",
+        "Pressure and volume",
+        "Chemical reactions and phase equilibrium"
+      ],
+      "answer": 0,
+      "explanation": "The melting of ice and boiling of water involve changes in kinetic energy and intermolecular forces. When ice melts, the kinetic energy increases, breaking some intermolecular forces. The wrong answers misinterpret the processes: density and temperature are not direct causes of phase changes, while pressure and volume relate to gas behavior, not ice melting. Chemical reactions do not occur in these physical transitions.",
+      "difficulty": 4,
+      "skillTag": "states of matter",
+      "misconceptions": [
+        null,
+        "Density drives phase changes.",
+        "Pressure affects melting.",
+        "Chemical reactions cause phase changes."
+      ],
+      "topic": "States of Matter",
+      "level": 4
+    },
+    {
+      "id": "hmq-states-of-matter-L4-2",
+      "type": "trueFalse",
+      "prompt": "When a substance transitions from a gas to a liquid, the process is called condensation.",
+      "answer": true,
+      "explanation": "Condensation is the process where gas molecules lose energy and transition into the liquid state. This is correctly identified in the statement. A common misconception is that condensation is related to evaporation, which is the opposite process where liquid turns into gas.",
+      "difficulty": 4,
+      "skillTag": "states of matter",
+      "misconceptions": [
+        null,
+        "Condensation is evaporation."
+      ],
+      "topic": "States of Matter",
+      "level": 4
+    },
+    {
+      "id": "hmq-states-of-matter-L4-3",
+      "type": "mcq",
+      "prompt": "When water is heated from 0°C to 100°C, it undergoes a phase change. What is the significance of the temperature at which this change occurs?",
+      "options": [
+        "It indicates the boiling point of water at standard atmospheric pressure.",
+        "It is the point where water reaches maximum density.",
+        "It shows the temperature where water becomes less dense than ice.",
+        "It marks the temperature at which water vapor condenses into liquid."
+      ],
+      "answer": 0,
+      "explanation": "The boiling point of water at standard atmospheric pressure is 100°C, where it transitions from liquid to gas. The other options misinterpret key properties of water, confusing phase changes and density characteristics.",
+      "difficulty": 4,
+      "skillTag": "phase transitions",
+      "misconceptions": [
+        null,
+        "maximum density is at 4°C",
+        "ice is less dense than water",
+        "condensation occurs at lower temperatures"
+      ],
+      "topic": "States of Matter",
+      "level": 4
+    },
+    {
+      "id": "hmq-states-of-matter-L4-4",
+      "type": "fill",
+      "prompt": "The process of changing directly from a solid to a gas is known as ___.",
+      "blanks": [
+        "sublimation"
+      ],
+      "answer": [
+        "sublimation"
+      ],
+      "explanation": "Sublimation refers to the direct transition from solid state to gas without passing through the liquid state, as seen with dry ice (solid CO2). Incorrect answers might confuse this with melting or evaporation, which involve the liquid phase.",
+      "difficulty": 3,
+      "skillTag": "states of matter",
+      "topic": "States of Matter",
+      "level": 4
+    },
+    {
+      "id": "hmq-states-of-matter-L4-5",
+      "type": "mcq",
+      "prompt": "Which of the following correctly describes the behavior of gas molecules compared to solid and liquid molecules?",
+      "options": [
+        "Gas molecules are tightly packed and vibrate in place.",
+        "Gas molecules are loosely packed and move freely.",
+        "Gas molecules are incompressible and fixed in shape.",
+        "Gas molecules have strong intermolecular forces."
+      ],
+      "answer": 1,
+      "explanation": "Gas molecules are loosely packed, allowing them to move freely and fill their container. This is in contrast to solids, which are tightly packed and vibrate, and liquids, which are loosely packed but not as free to move as gases. The wrong answers reflect misunderstandings about the nature of gases and their intermolecular forces.",
+      "difficulty": 4,
+      "skillTag": "states of matter",
+      "topic": "States of Matter",
+      "level": 4
+    },
+    {
+      "id": "hmq-the-water-cycle-L1-1",
+      "type": "mcq",
+      "prompt": "What process in the water cycle involves water turning into vapor?",
+      "options": [
+        "Evaporation",
+        "Condensation",
+        "Precipitation",
+        "Collection"
+      ],
+      "answer": 0,
+      "explanation": "Evaporation is the process where liquid water is transformed into water vapor. Condensation is the opposite process, where vapor turns back into liquid. Precipitation refers to water falling from clouds, while collection is the gathering of water in bodies like rivers and lakes.",
+      "difficulty": 1,
+      "skillTag": "water cycle",
+      "misconceptions": [
+        null,
+        "water vapor turns to liquid",
+        "water falls as rain",
+        "water gathers in lakes"
+      ],
+      "topic": "The Water Cycle",
+      "level": 1
+    },
+    {
+      "id": "hmq-the-water-cycle-L1-2",
+      "type": "trueFalse",
+      "prompt": "Condensation is a process where water vapor becomes liquid water.",
+      "answer": true,
+      "explanation": "This statement is true. Condensation is when water vapor cools and transforms back into liquid water, forming clouds. The misconception might be that condensation is related to evaporation, which is the reverse process.",
+      "difficulty": 1,
+      "skillTag": "water cycle",
+      "misconceptions": [
+        null,
+        "it involves liquid turning to vapor"
+      ],
+      "topic": "The Water Cycle",
+      "level": 1
+    },
+    {
+      "id": "hmq-the-water-cycle-L1-3",
+      "type": "mcq",
+      "prompt": "What is precipitation in the water cycle?",
+      "options": [
+        "Water vapor forming clouds",
+        "Rain or snow falling to the ground",
+        "Water collecting in rivers",
+        "Water evaporating from the ocean"
+      ],
+      "answer": 1,
+      "explanation": "Precipitation refers specifically to water that falls from clouds in forms such as rain, snow, or sleet. The other options describe different processes in the water cycle, such as evaporation and collection.",
+      "difficulty": 1,
+      "skillTag": "water cycle",
+      "misconceptions": [
+        "it refers to clouds forming",
+        null,
+        "it means gathering water",
+        "it describes evaporation"
+      ],
+      "topic": "The Water Cycle",
+      "level": 1
+    },
+    {
+      "id": "hmq-the-water-cycle-L1-4",
+      "type": "fill",
+      "prompt": "The process of water moving from the ground to the atmosphere is called ___.",
+      "blanks": [
+        "evaporation"
+      ],
+      "answer": [
+        "evaporation"
+      ],
+      "explanation": "Evaporation is the process where liquid water is heated and changes to vapor, rising into the atmosphere. Other processes in the water cycle, like precipitation or collection, do not describe this movement.",
+      "difficulty": 1,
+      "skillTag": "water cycle",
+      "topic": "The Water Cycle",
+      "level": 1
+    },
+    {
+      "id": "hmq-the-water-cycle-L1-5",
+      "type": "mcq",
+      "prompt": "Which of the following describes the collection stage of the water cycle?",
+      "options": [
+        "Water vapor condensing into clouds",
+        "Water falling as rain",
+        "Water gathering in oceans and lakes",
+        "Water evaporating into the atmosphere"
+      ],
+      "answer": 2,
+      "explanation": "Collection refers to water that has fallen to the ground, gathering in bodies like lakes, rivers, and oceans. The other options describe different stages of the water cycle, such as condensation and evaporation.",
+      "difficulty": 1,
+      "skillTag": "water cycle",
+      "topic": "The Water Cycle",
+      "level": 1
+    },
+    {
+      "id": "hmq-the-water-cycle-L2-1",
+      "type": "mcq",
+      "prompt": "When water vapor condenses in the atmosphere, what process occurs next?",
+      "options": [
+        "Precipitation",
+        "Evaporation",
+        "Transpiration",
+        "Infiltration"
+      ],
+      "answer": 0,
+      "explanation": "Precipitation occurs when water vapor condenses into droplets heavy enough to fall to the ground. Evaporation is the process of water turning into vapor, and transpiration involves water leaving plants, while infiltration is water soaking into the ground.",
+      "difficulty": 2,
+      "skillTag": "Hydrology",
+      "misconceptions": [
+        null,
+        "Water vapor turns into liquid directly on the ground.",
+        "Plants release water vapor into the air before condensation.",
+        "Water seeps into the ground without any change in state."
+      ],
+      "topic": "The Water Cycle",
+      "level": 2
+    },
+    {
+      "id": "hmq-the-water-cycle-L2-2",
+      "type": "trueFalse",
+      "prompt": "Condensation and evaporation are two processes that are part of the water cycle.",
+      "answer": true,
+      "explanation": "Both condensation and evaporation are essential processes in the water cycle. Condensation transforms vapor into liquid, while evaporation changes liquid into vapor. These processes continuously cycle water through different states.",
+      "difficulty": 2,
+      "skillTag": "Hydrology",
+      "misconceptions": [
+        null,
+        "Only one of these processes is involved in the water cycle."
+      ],
+      "topic": "The Water Cycle",
+      "level": 2
+    },
+    {
+      "id": "hmq-the-water-cycle-L2-3",
+      "type": "mcq",
+      "prompt": "Which of the following best describes infiltration in the water cycle?",
+      "options": [
+        "Water entering the soil from rain",
+        "Water vapor condensing into clouds",
+        "Water flowing into rivers and lakes",
+        "Water evaporating from the surface"
+      ],
+      "answer": 0,
+      "explanation": "Infiltration describes the process where water from precipitation enters the soil. This is different from condensation, which forms clouds, and evaporation, which is the process of water turning into vapor.",
+      "difficulty": 2,
+      "skillTag": "Hydrology",
+      "misconceptions": [
+        null,
+        "Infiltration occurs when vapor condenses.",
+        "Infiltration is when water collects in bodies of water.",
+        "Infiltration happens when water evaporates."
+      ],
+      "topic": "The Water Cycle",
+      "level": 2
+    },
+    {
+      "id": "hmq-the-water-cycle-L2-4",
+      "type": "mcq",
+      "prompt": "Which step in the water cycle follows precipitation?",
+      "options": [
+        "Infiltration",
+        "Condensation",
+        "Transpiration",
+        "Evaporation"
+      ],
+      "answer": 0,
+      "explanation": "After precipitation, water can infiltrate into the ground, replenishing groundwater reserves. Condensation occurs before precipitation, while transpiration involves plants releasing moisture, and evaporation is the process of water returning to vapor.",
+      "difficulty": 2,
+      "skillTag": "Hydrology",
+      "misconceptions": [
+        null,
+        "Condensation happens immediately after it rains.",
+        "Transpiration releases water vapor after rain falls.",
+        "Evaporation occurs before precipitation happens."
+      ],
+      "topic": "The Water Cycle",
+      "level": 2
+    },
+    {
+      "id": "hmq-the-water-cycle-L2-5",
+      "type": "fill",
+      "prompt": "During ____ , water from oceans and lakes turns into vapor and rises into the atmosphere.",
+      "blanks": [
+        "evaporation"
+      ],
+      "answer": [
+        "evaporation"
+      ],
+      "explanation": "Evaporation is the process where liquid water changes into vapor due to heat, allowing it to rise into the atmosphere. This is a crucial step in the water cycle.",
+      "difficulty": 2,
+      "skillTag": "Hydrology",
+      "topic": "The Water Cycle",
+      "level": 2
+    },
+    {
+      "id": "hmq-the-water-cycle-L3-1",
+      "type": "mcq",
+      "prompt": "In the water cycle, which process directly contributes to the formation of clouds?",
+      "options": [
+        "Evaporation",
+        "Precipitation",
+        "Transpiration",
+        "Collection"
+      ],
+      "answer": 0,
+      "explanation": "Evaporation contributes to cloud formation as water vapor rises and cools, leading to condensation. Some may confuse transpiration, which involves plants releasing water vapor, as the primary process for cloud formation.",
+      "difficulty": 3,
+      "skillTag": "Earth Science",
+      "misconceptions": [
+        null,
+        "Precipitation is the main process",
+        "Transpiration is the main contributor",
+        "Collection contributes to cloud formation"
+      ],
+      "topic": "The Water Cycle",
+      "level": 3
+    },
+    {
+      "id": "hmq-the-water-cycle-L3-2",
+      "type": "mcq",
+      "prompt": "During a hot summer day, you observe puddles of water disappearing. This can be explained by which two processes of the water cycle?",
+      "options": [
+        "Evaporation and condensation",
+        "Condensation and precipitation",
+        "Evaporation and runoff",
+        "Precipitation and infiltration"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is evaporation and condensation. Puddles disappear due to evaporation, where water turns into vapor. The other options confuse evaporation with related processes like condensation, which occurs later in the cycle.",
+      "difficulty": 3,
+      "skillTag": "Earth Science",
+      "misconceptions": [
+        null,
+        "Condensation happens instead of evaporation.",
+        "Runoff does not explain puddle disappearance.",
+        "Precipitation is not directly related to puddles disappearing."
+      ],
+      "topic": "The Water Cycle",
+      "level": 3
+    },
+    {
+      "id": "hmq-the-water-cycle-L3-3",
+      "type": "mcq",
+      "prompt": "Which of the following best describes runoff in the water cycle?",
+      "options": [
+        "Water flowing over land to oceans and rivers",
+        "Water vapor turning into liquid water",
+        "Water falling from the atmosphere",
+        "Water soaking into the ground"
+      ],
+      "answer": 0,
+      "explanation": "The correct answer is water flowing over land to oceans and rivers. Runoff refers to water that travels over the surface, distinguishing it from infiltration, which involves water soaking into the ground.",
+      "difficulty": 3,
+      "skillTag": "Earth Science",
+      "misconceptions": [
+        null,
+        "Runoff is when water vapor condenses.",
+        "Runoff is the same as precipitation.",
+        "Infiltration is runoff."
+      ],
+      "topic": "The Water Cycle",
+      "level": 3
+    },
+    {
+      "id": "hmq-the-water-cycle-L3-4",
+      "type": "mcq",
+      "prompt": "During a hot summer day, water from a lake evaporates into the atmosphere. This process is called:",
+      "options": [
+        "Condensation",
+        "Evaporation",
+        "Precipitation",
+        "Transpiration"
+      ],
+      "answer": 1,
+      "explanation": "Evaporation is the process where liquid water turns into vapor due to heat. Condensation is the opposite, where vapor turns back into liquid. Precipitation refers to water falling from clouds, and transpiration involves water loss from plants.",
+      "difficulty": 3,
+      "skillTag": "Earth Science",
+      "topic": "The Water Cycle",
+      "level": 3
+    },
+    {
+      "id": "hmq-the-water-cycle-L3-5",
+      "type": "trueFalse",
+      "prompt": "Condensation occurs when water vapor cools and changes back into liquid water.",
+      "answer": true,
+      "explanation": "Condensation is the process where water vapor in the air cools and transforms into liquid, forming clouds. Some may confuse this with evaporation, which is the process of water turning into vapor.",
+      "difficulty": 3,
+      "skillTag": "Earth Science",
+      "topic": "The Water Cycle",
+      "level": 3
+    },
+    {
+      "id": "hmq-the-water-cycle-L4-1",
+      "type": "mcq",
+      "prompt": "During a hot summer day, water from a lake evaporates into the atmosphere. This process leads to cloud formation. Which statement best explains the relationship between evaporation and cloud formation?",
+      "options": [
+        "Evaporation increases humidity, which allows condensation to occur.",
+        "Evaporation cools the air, preventing condensation.",
+        "Evaporation directly forms clouds without the need for condensation.",
+        "Evaporation occurs only at night, affecting clouds in the morning."
+      ],
+      "answer": 0,
+      "explanation": "Evaporation adds water vapor to the air, increasing humidity, which is necessary for condensation to form clouds. The other options incorrectly describe the relationship or timing of these processes.",
+      "difficulty": 4,
+      "skillTag": "water cycle",
+      "misconceptions": [
+        null,
+        "Evaporation cools the air, preventing condensation.",
+        "Evaporation directly forms clouds without the need for condensation.",
+        "Evaporation occurs only at night, affecting clouds in the morning."
+      ],
+      "topic": "The Water Cycle",
+      "level": 4
+    },
+    {
+      "id": "hmq-the-water-cycle-L4-2",
+      "type": "trueFalse",
+      "prompt": "Transpiration is the process where plants release water vapor into the atmosphere, contributing to the water cycle.",
+      "answer": true,
+      "explanation": "Transpiration is indeed the process by which plants release water vapor, playing a significant role in the water cycle. A misconception is that transpiration is not related to the water cycle, which overlooks its contribution.",
+      "difficulty": 4,
+      "skillTag": "eval.the-water-cycle",
+      "misconceptions": [
+        null,
+        "Transpiration is not related to the water cycle."
+      ],
+      "topic": "The Water Cycle",
+      "level": 4
+    },
+    {
+      "id": "hmq-the-water-cycle-L4-3",
+      "type": "mcq",
+      "prompt": "Which of the following processes contributes to the purification of water in the water cycle?",
+      "options": [
+        "Evaporation, as it leaves impurities behind.",
+        "Condensation, as it captures pollutants.",
+        "Precipitation, which filters water through layers of soil.",
+        "Collection, where water is gathered into bodies."
+      ],
+      "answer": 0,
+      "explanation": "Evaporation purifies water by leaving impurities behind as it changes into vapor. The other options either misrepresent the processes or suggest incorrect filtration mechanisms in the cycle.",
+      "difficulty": 4,
+      "skillTag": "eval.the-water-cycle",
+      "misconceptions": [
+        null,
+        "Condensation, as it captures pollutants.",
+        "Precipitation, which filters water through layers of soil.",
+        "Collection, where water is gathered into bodies."
+      ],
+      "topic": "The Water Cycle",
+      "level": 4
+    },
+    {
+      "id": "hmq-the-water-cycle-L4-4",
+      "type": "fill",
+      "prompt": "The process of ________ occurs when water vapor cools and changes back into liquid droplets, forming clouds.",
+      "blanks": [
+        "condensation"
+      ],
+      "answer": [
+        "condensation"
+      ],
+      "explanation": "Condensation is the process where water vapor cools and turns into liquid, forming clouds. Not recognizing this leads to confusion with evaporation, which is the opposite process.",
+      "difficulty": 4,
+      "skillTag": "eval.the-water-cycle",
+      "topic": "The Water Cycle",
+      "level": 4
+    },
+    {
+      "id": "hmq-the-water-cycle-L4-5",
+      "type": "order",
+      "prompt": "Put the stages of the water cycle in order starting from evaporation to precipitation.",
+      "options": [
+        "Condensation",
+        "Evaporation",
+        "Precipitation",
+        "Collection"
+      ],
+      "answer": [
+        "Evaporation",
+        "Condensation",
+        "Precipitation",
+        "Collection"
+      ],
+      "explanation": "The water cycle begins with evaporation, followed by condensation, then precipitation, and finally collection. Misplacing these stages may indicate misunderstanding of how water transitions through different phases.",
+      "difficulty": 4,
+      "skillTag": "water cycle",
+      "topic": "The Water Cycle",
+      "level": 4
+    },
+    {
+      "id": "hmq-electric-circuits-L1-1",
+      "type": "trueFalse",
+      "prompt": "A circuit must be closed for current to flow.",
+      "answer": true,
+      "explanation": "Current can only flow in a closed circuit where there is a complete path. An open circuit breaks this path, stopping the flow of current.",
+      "difficulty": 1,
+      "skillTag": "circuits",
+      "misconceptions": [
+        null,
+        "Current can flow in an open circuit"
+      ],
+      "topic": "Electric Circuits",
+      "level": 1
+    },
+    {
+      "id": "hmq-electric-circuits-L1-2",
+      "type": "mcq",
+      "prompt": "Which component is used to measure voltage in an electric circuit?",
+      "options": [
+        "Ammeter",
+        "Voltmeter",
+        "Resistor",
+        "Capacitor"
+      ],
+      "answer": 1,
+      "explanation": "A voltmeter measures the voltage across two points in a circuit. An ammeter measures current, a resistor limits current, and a capacitor stores charge.",
+      "difficulty": 1,
+      "skillTag": "Electricity",
+      "topic": "Electric Circuits",
+      "level": 1
+    },
+    {
+      "id": "hmq-electric-circuits-L1-3",
+      "type": "trueFalse",
+      "prompt": "In a series circuit, the current is the same through all components.",
+      "answer": true,
+      "explanation": "In a series circuit, the same current flows through each component because there is only one path for the current. In parallel circuits, current can vary in different branches.",
+      "difficulty": 1,
+      "skillTag": "Circuits",
+      "topic": "Electric Circuits",
+      "level": 1
+    },
+    {
+      "id": "hmq-electric-circuits-L1-4",
+      "type": "mcq",
+      "prompt": "What is the unit of electric current?",
+      "options": [
+        "Ohm",
+        "Volt",
+        "Ampere",
+        "Watt"
+      ],
+      "answer": 2,
+      "explanation": "The unit of electric current is the Ampere, commonly abbreviated as Amp. Ohm is the unit of resistance, Volt is the unit of voltage, and Watt is the unit of power.",
+      "difficulty": 1,
+      "skillTag": "Electricity",
+      "topic": "Electric Circuits",
+      "level": 1
+    },
+    {
+      "id": "hmq-electric-circuits-L1-5",
+      "type": "fill",
+      "prompt": "In an electric circuit, _______ is the opposition to the flow of current.",
+      "blanks": [
+        "___"
+      ],
+      "answer": [
+        "resistance"
+      ],
+      "explanation": "Resistance is the property that opposes the flow of electric current, measured in Ohms. Voltage drives the current while resistance limits it.",
+      "difficulty": 1,
+      "skillTag": "Circuits",
+      "topic": "Electric Circuits",
+      "level": 1
+    },
+    {
+      "id": "hmq-electric-circuits-L2-1",
+      "type": "trueFalse",
+      "prompt": "In a series circuit, the total resistance is the sum of individual resistances.",
+      "answer": true,
+      "explanation": "In series circuits, resistances add up because the current must pass through each resistor in sequence, increasing the overall resistance. The misconception held by some learners is that resistances in series work like parallel resistances, which is incorrect.",
+      "difficulty": 2,
+      "skillTag": "Electricity",
+      "misconceptions": [
+        null,
+        "Series circuits have lower total resistance than individual resistances"
+      ],
+      "topic": "Electric Circuits",
+      "level": 2
+    },
+    {
+      "id": "hmq-electric-circuits-L2-2",
+      "type": "trueFalse",
+      "prompt": "In a parallel circuit, removing one branch does not affect the current in other branches.",
+      "answer": true,
+      "explanation": "In a parallel circuit, each branch operates independently, so removing one branch does not affect the others. The misconception might be that all branches are dependent on each other, which is not true.",
+      "difficulty": 2,
+      "skillTag": "Electricity",
+      "misconceptions": [
+        null,
+        "Removing one branch affects the entire circuit."
+      ],
+      "topic": "Electric Circuits",
+      "level": 2
+    },
+    {
+      "id": "hmq-electric-circuits-L2-3",
+      "type": "mcq",
+      "prompt": "A student connects a voltage source to a resistor and measures a current of 3 amperes. If the voltage is 12 volts, what is the resistance in the circuit?",
+      "options": [
+        "4 ohms",
+        "3 ohms",
+        "12 ohms",
+        "36 ohms"
+      ],
+      "answer": 0,
+      "explanation": "Using Ohm's Law (V = IR), resistance (R) can be calculated as R = V/I = 12V/3A = 4 ohms. The other options result from incorrect applications of Ohm's Law.",
+      "difficulty": 2,
+      "skillTag": "Circuits",
+      "misconceptions": [
+        null,
+        "Resistance is equal to current.",
+        "Resistance is equal to voltage.",
+        "Resistance is incorrectly calculated."
+      ],
+      "topic": "Electric Circuits",
+      "level": 2
+    },
+    {
+      "id": "hmq-electric-circuits-L2-4",
+      "type": "mcq",
+      "prompt": "In a circuit with a 12V battery and a 4Ω resistor, what is the current flowing through the circuit?",
+      "options": [
+        "3A",
+        "4A",
+        "2A",
+        "1A"
+      ],
+      "answer": 0,
+      "explanation": "Using Ohm's Law, I = V/R, we calculate I = 12V/4Ω = 3A. The other choices reflect incorrect calculations of current.",
+      "difficulty": 2,
+      "skillTag": "Electricity",
+      "misconceptions": [
+        null,
+        "Current is equal to resistance",
+        "Voltage is halved",
+        "Voltage and current are the same"
+      ],
+      "topic": "Electric Circuits",
+      "level": 2
+    },
+    {
+      "id": "hmq-electric-circuits-L2-5",
+      "type": "mcq",
+      "prompt": "If a circuit has a voltage of 9 volts and a resistance of 3 ohms, what is the current flowing through the circuit?",
+      "options": [
+        "3 amperes",
+        "6 amperes",
+        "9 amperes",
+        "12 amperes"
+      ],
+      "answer": 1,
+      "explanation": "Using Ohm's Law (V = I × R), current I can be calculated as I = V/R. Here, I = 9V/3Ω = 3A. The other options result from incorrect calculations or misunderstandings of Ohm's Law.",
+      "difficulty": 2,
+      "skillTag": "Electricity",
+      "topic": "Electric Circuits",
+      "level": 2
+    },
+    {
+      "id": "hmq-electric-circuits-L3-1",
+      "type": "trueFalse",
+      "prompt": "In a series circuit, if one component fails, the entire circuit stops working.",
+      "answer": true,
+      "explanation": "This statement is true because in a series circuit, the current flows through each component sequentially. If one component fails, it breaks the circuit, stopping the flow of current. The misconception is that only the failed component stops working while others continue to operate.",
+      "difficulty": 2,
+      "skillTag": "Circuits",
+      "misconceptions": [
+        null,
+        "Only the failed component stops, others continue"
+      ],
+      "topic": "Electric Circuits",
+      "level": 3
+    },
+    {
+      "id": "hmq-electric-circuits-L3-2",
+      "type": "mcq",
+      "prompt": "A circuit consists of a 9V battery and two identical resistors in series. What is the voltage drop across each resistor?",
+      "options": [
+        "4.5V",
+        "9V",
+        "6V",
+        "3V"
+      ],
+      "answer": 0,
+      "explanation": "In a series circuit, the total voltage is divided equally among identical resistors. Therefore, each resistor receives a voltage drop of 4.5V when using a 9V battery. The other options misinterpret the voltage distribution in the circuit.",
+      "difficulty": 3,
+      "skillTag": "Electricity",
+      "misconceptions": [
+        null,
+        "Each resistor gets the full 9V",
+        "The voltage drop is 6V",
+        "Each resistor gets only 3V"
+      ],
+      "topic": "Electric Circuits",
+      "level": 3
+    },
+    {
+      "id": "hmq-electric-circuits-L3-3",
+      "type": "mcq",
+      "prompt": "A circuit has two resistors in series, one with 6 ohms and another with 4 ohms. What is the total resistance of the circuit?",
+      "options": [
+        "10 ohms",
+        "2 ohms",
+        "24 ohms",
+        "0.6 ohms"
+      ],
+      "answer": 0,
+      "explanation": "In a series circuit, total resistance is the sum of the individual resistances. Thus, 6 ohms + 4 ohms = 10 ohms. The other options reflect misunderstandings about how resistance adds in series.",
+      "difficulty": 3,
+      "skillTag": "circuit analysis",
+      "misconceptions": [
+        null,
+        "Resistance decreases when resistors are added.",
+        "Ohms multiply in series.",
+        "Total resistance is less than the smallest resistor."
+      ],
+      "topic": "Electric Circuits",
+      "level": 3
+    },
+    {
+      "id": "hmq-electric-circuits-L3-4",
+      "type": "mcq",
+      "prompt": "A student sets up a simple circuit with a battery, a resistor, and a light bulb. If the resistor value is increased, what will happen to the brightness of the light bulb?",
+      "options": [
+        "The brightness will increase",
+        "The brightness will decrease",
+        "The brightness will remain the same",
+        "The light bulb will turn off"
+      ],
+      "answer": 1,
+      "explanation": "Increasing the resistor value reduces the current flowing through the circuit, which decreases the brightness of the light bulb. The other options incorrectly assume that more resistance increases current or has no effect on brightness.",
+      "difficulty": 3,
+      "skillTag": "Electricity",
+      "topic": "Electric Circuits",
+      "level": 3
+    },
+    {
+      "id": "hmq-electric-circuits-L3-5",
+      "type": "fill",
+      "prompt": "In a parallel circuit, the total current is equal to the sum of the currents through each branch. This can be expressed as: I_total = I_1 + I_2 + ___",
+      "blanks": [
+        "I_n"
+      ],
+      "answer": [
+        "I_n"
+      ],
+      "explanation": "In a parallel circuit, the total current (I_total) is indeed the sum of the currents through each branch (I_1, I_2, ..., I_n). The blank must be filled with 'I_n' to reflect that there can be multiple branches. Failing to recognize that there can be many branches reflects a misunderstanding of how parallel circuits operate.",
+      "difficulty": 3,
+      "skillTag": "Circuits",
+      "topic": "Electric Circuits",
+      "level": 3
+    },
+    {
+      "id": "hmq-electric-circuits-L4-1",
+      "type": "trueFalse",
+      "prompt": "A parallel circuit with multiple branches has the same voltage across each branch. True or False?",
+      "answer": true,
+      "explanation": "In a parallel circuit, all branches receive the same voltage from the power source, which is a defining characteristic. The misconception that branches have different voltages arises from confusion with series circuits.",
+      "difficulty": 4,
+      "skillTag": "eval.electric-circuits",
+      "misconceptions": [
+        null,
+        "assuming voltage differs in parallel branches"
+      ],
+      "topic": "Electric Circuits",
+      "level": 4
+    },
+    {
+      "id": "hmq-electric-circuits-L4-2",
+      "type": "mcq",
+      "prompt": "Two resistors, R1 = 4Ω and R2 = 12Ω, are connected in parallel. What is the equivalent resistance of this parallel combination?",
+      "options": [
+        "3Ω",
+        "4Ω",
+        "8Ω",
+        "16Ω"
+      ],
+      "answer": 0,
+      "explanation": "The formula for parallel resistance is 1/R_eq = 1/R1 + 1/R2, which gives 1/R_eq = 1/4 + 1/12 = 1/3, so R_eq = 3Ω. The option '4Ω' reflects misunderstanding of combining resistances.",
+      "difficulty": 4,
+      "skillTag": "resistors",
+      "misconceptions": [
+        null,
+        "confusing series and parallel resistance calculations",
+        "miscalculating the reciprocal of resistances",
+        "incorrectly adding resistances directly"
+      ],
+      "topic": "Electric Circuits",
+      "level": 4
+    },
+    {
+      "id": "hmq-electric-circuits-L4-3",
+      "type": "mcq",
+      "prompt": "A circuit contains a 12V battery connected to a resistor of 4 ohms and a capacitor of 6 microfarads in series. Calculate the total current flowing through the circuit when the capacitor is fully charged.",
+      "options": [
+        "0.5 A",
+        "3 A",
+        "2 A",
+        "1 A"
+      ],
+      "answer": 0,
+      "explanation": "The current flowing through a charged capacitor is zero because it behaves like an open circuit. The other options reflect misconceptions about the behavior of capacitors in steady-state.",
+      "difficulty": 4,
+      "skillTag": "electricity",
+      "misconceptions": [
+        null,
+        "Capacitors always allow current flow",
+        "Current is calculated using voltage and resistance",
+        "Current does not depend on capacitors"
+      ],
+      "topic": "Electric Circuits",
+      "level": 4
+    },
+    {
+      "id": "hmq-electric-circuits-L4-4",
+      "type": "trueFalse",
+      "prompt": "In a parallel circuit, the total voltage across each component is the same as the source voltage.",
+      "answer": true,
+      "explanation": "In a parallel circuit, each component experiences the same voltage as the source, which is a defining characteristic. Some learners mistakenly believe that voltage is divided among components.",
+      "difficulty": 4,
+      "skillTag": "circuits",
+      "misconceptions": [
+        null,
+        "Voltage is shared among components in parallel"
+      ],
+      "topic": "Electric Circuits",
+      "level": 4
+    },
+    {
+      "id": "hmq-electric-circuits-L4-5",
+      "type": "mcq",
+      "prompt": "A circuit contains a 12V battery connected to two resistors in series, with values of 4Ω and 6Ω. Calculate the total current flowing through the circuit.",
+      "options": [
+        "0.8 A",
+        "1.2 A",
+        "2 A",
+        "3 A"
+      ],
+      "answer": 1,
+      "explanation": "The total resistance in series is 4Ω + 6Ω = 10Ω. Using Ohm's Law (I = V/R), the current is 12V / 10Ω = 1.2 A. The other choices result from incorrect applications of Ohm's Law or misunderstanding of series circuits.",
+      "difficulty": 4,
+      "skillTag": "Electricity",
+      "topic": "Electric Circuits",
+      "level": 4
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L1-1",
+      "type": "trueFalse",
+      "prompt": "A Waxing Gibbous Moon is the phase just before the Full Moon.",
+      "answer": true,
+      "explanation": "A Waxing Gibbous Moon occurs just before the Full Moon, with more than half of the Moon illuminated. The phase right after the Full Moon is the Waning Gibbous, where the illumination starts to decrease.",
+      "difficulty": 1,
+      "skillTag": "moon phases",
+      "misconceptions": [
+        null,
+        "it is the phase just after the Full Moon"
+      ],
+      "topic": "Phases of the Moon",
+      "level": 1
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L1-2",
+      "type": "mcq",
+      "prompt": "How long does it take for the Moon to complete one full cycle of phases?",
+      "options": [
+        "29.5 days",
+        "30 days",
+        "28 days",
+        "31 days"
+      ],
+      "answer": 0,
+      "explanation": "The Moon takes approximately 29.5 days to complete one full cycle of phases, known as a lunar month. This duration is slightly longer than the 28 days of the lunar cycle often mentioned. The other options do not accurately represent the lunar cycle duration.",
+      "difficulty": 1,
+      "skillTag": "moon phases",
+      "misconceptions": [
+        null,
+        "it is a complete month",
+        "it is shorter than the lunar month",
+        "it is longer than the lunar month"
+      ],
+      "topic": "Phases of the Moon",
+      "level": 1
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L1-3",
+      "type": "mcq",
+      "prompt": "What is the phase of the Moon when it is not visible from Earth?",
+      "options": [
+        "New Moon",
+        "Full Moon",
+        "First Quarter",
+        "Last Quarter"
+      ],
+      "answer": 0,
+      "explanation": "The New Moon phase occurs when the Moon is positioned between the Earth and the Sun, making it invisible from Earth. The Full Moon, in contrast, is fully illuminated and visible. The First Quarter and Last Quarter refer to other phases where part of the Moon is visible.",
+      "difficulty": 1,
+      "skillTag": "Astronomy",
+      "misconceptions": [
+        null,
+        "The Full Moon is invisible.",
+        "The First Quarter is when the Moon is not visible.",
+        "The Last Quarter means no visibility."
+      ],
+      "topic": "Phases of the Moon",
+      "level": 1
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L1-4",
+      "type": "trueFalse",
+      "prompt": "The Full Moon phase occurs approximately two weeks after the New Moon phase.",
+      "answer": true,
+      "explanation": "The Full Moon does occur about two weeks after the New Moon phase, which is the time it takes for the Moon to complete half of its lunar cycle. A common misunderstanding is that this duration is longer, but it is indeed about 29.5 days for a full cycle.",
+      "difficulty": 1,
+      "skillTag": "Astronomy",
+      "misconceptions": [
+        null,
+        "The Full Moon happens one week after New Moon."
+      ],
+      "topic": "Phases of the Moon",
+      "level": 1
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L1-5",
+      "type": "mcq",
+      "prompt": "Which phase comes directly after the New Moon?",
+      "options": [
+        "Waxing Crescent",
+        "Waning Crescent",
+        "Full Moon",
+        "Last Quarter"
+      ],
+      "answer": 0,
+      "explanation": "The Waxing Crescent phase follows the New Moon as the Moon begins to reflect more sunlight. The Waning Crescent occurs later in the cycle. The Full Moon occurs after the First Quarter, not directly after the New Moon.",
+      "difficulty": 1,
+      "skillTag": "Astronomy",
+      "misconceptions": [
+        null,
+        "The Waning Crescent comes after New Moon.",
+        "The Full Moon follows the New Moon.",
+        "The Last Quarter is next after New Moon."
+      ],
+      "topic": "Phases of the Moon",
+      "level": 1
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L2-1",
+      "type": "mcq",
+      "prompt": "What is the phase of the Moon called when it is more than half illuminated but not yet full?",
+      "options": [
+        "Waxing Gibbous",
+        "Waning Gibbous",
+        "First Quarter",
+        "Last Quarter"
+      ],
+      "answer": 0,
+      "explanation": "The Waxing Gibbous phase occurs when more than half of the Moon's surface is illuminated and it is approaching the Full Moon. The Waning Gibbous is after the Full Moon, while First and Last Quarter phases describe half-illuminated conditions.",
+      "difficulty": 2,
+      "skillTag": "Lunar Phases",
+      "misconceptions": [
+        null,
+        "Waning Gibbous is more than half illuminated.",
+        "First Quarter is more than half illuminated.",
+        "Last Quarter describes a similar phase."
+      ],
+      "topic": "Phases of the Moon",
+      "level": 2
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L2-2",
+      "type": "trueFalse",
+      "prompt": "A new moon occurs when the Moon is positioned directly between the Earth and the Sun.",
+      "answer": true,
+      "explanation": "This statement is true because during a new moon, the Moon is between the Earth and the Sun, making it not visible from Earth. Some may confuse this with a full moon, which occurs when the Earth is between the Sun and the Moon.",
+      "difficulty": 2,
+      "skillTag": "Lunar Phases",
+      "misconceptions": [
+        null,
+        "New moon is when the Earth is between the Sun and Moon."
+      ],
+      "topic": "Phases of the Moon",
+      "level": 2
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L2-3",
+      "type": "mcq",
+      "prompt": "What is the correct order of the lunar phases starting from the new moon?",
+      "options": [
+        "New Moon, Waxing Crescent, First Quarter, Full Moon",
+        "New Moon, Full Moon, Third Quarter, Waxing Crescent",
+        "Waxing Crescent, New Moon, First Quarter, Full Moon",
+        "Full Moon, Waxing Gibbous, New Moon, First Quarter"
+      ],
+      "answer": 0,
+      "explanation": "The correct order begins with the new moon, followed by waxing crescent, first quarter, and then full moon. The other options misplace the phases or start with the wrong phase.",
+      "difficulty": 2,
+      "skillTag": "Lunar Phases",
+      "misconceptions": [
+        null,
+        "Starts with Full Moon instead of New Moon.",
+        "Starts with Waxing Crescent instead of New Moon.",
+        "Starts with Full Moon instead of New Moon."
+      ],
+      "topic": "Phases of the Moon",
+      "level": 2
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L2-4",
+      "type": "mcq",
+      "prompt": "Which phase occurs approximately one week after the New Moon?",
+      "options": [
+        "Full Moon",
+        "Last Quarter",
+        "First Quarter",
+        "Waxing Crescent"
+      ],
+      "answer": 2,
+      "explanation": "The First Quarter phase happens about a week after the New Moon when half of the Moon is illuminated. The Full Moon occurs two weeks after the New Moon, while the Last Quarter happens a week after the Full Moon. Waxing Crescent describes the phase before First Quarter.",
+      "difficulty": 2,
+      "skillTag": "Lunar Phases",
+      "topic": "Phases of the Moon",
+      "level": 2
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L2-5",
+      "type": "mcq",
+      "prompt": "If the Moon is in the Full Moon phase, what phase will it be in one week later?",
+      "options": [
+        "New Moon",
+        "Last Quarter",
+        "First Quarter",
+        "Waxing Gibbous"
+      ],
+      "answer": 1,
+      "explanation": "One week after the Full Moon, the Moon transitions to the Last Quarter phase, where half of the Moon is illuminated again. The New Moon occurs two weeks after the Full Moon, and the First Quarter comes before Full Moon. Waxing Gibbous is before Full Moon.",
+      "difficulty": 2,
+      "skillTag": "Lunar Phases",
+      "topic": "Phases of the Moon",
+      "level": 2
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L3-1",
+      "type": "mcq",
+      "prompt": "During a lunar month, the Moon goes through its phases. If the Moon is currently a waxing gibbous, which phase will it transition to next?",
+      "options": [
+        "Full Moon",
+        "Waning Crescent",
+        "New Moon",
+        "First Quarter"
+      ],
+      "answer": 0,
+      "explanation": "A waxing gibbous phase occurs before the Full Moon, so it will transition to a Full Moon. The other options incorrectly suggest phases that occur later or earlier in the lunar cycle.",
+      "difficulty": 3,
+      "skillTag": "phases",
+      "misconceptions": [
+        null,
+        "A waxing gibbous follows a waning crescent",
+        "A waning crescent is after a Full Moon",
+        "A first quarter is the next phase after waxing gibbous"
+      ],
+      "topic": "Phases of the Moon",
+      "level": 3
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L3-2",
+      "type": "mcq",
+      "prompt": "During a lunar cycle, the Moon transitions from the New Moon to the Full Moon. If a student observes the Moon on the 14th day of the lunar cycle, which phase is it likely experiencing?",
+      "options": [
+        "Waxing Gibbous",
+        "Waning Gibbous",
+        "First Quarter",
+        "Waning Crescent"
+      ],
+      "answer": 0,
+      "explanation": "On the 14th day of the lunar cycle, the Moon is typically in the Waxing Gibbous phase, as it is approaching Full Moon. A common misconception is confusing it with the Waning Gibbous, which occurs after the Full Moon.",
+      "difficulty": 3,
+      "skillTag": "phases",
+      "misconceptions": [
+        null,
+        "occurs before the Full Moon",
+        "is the phase following New Moon",
+        "happens after Full Moon"
+      ],
+      "topic": "Phases of the Moon",
+      "level": 3
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L3-3",
+      "type": "trueFalse",
+      "prompt": "The Moon is fully illuminated during the New Moon phase.",
+      "answer": false,
+      "explanation": "During the New Moon, the side of the Moon facing Earth is not illuminated, making it appear dark. This statement is false. Conversely, the Full Moon is when it is fully illuminated.",
+      "difficulty": 3,
+      "skillTag": "lunar cycle",
+      "topic": "Phases of the Moon",
+      "level": 3
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L3-4",
+      "type": "mcq",
+      "prompt": "If you observe a waxing crescent Moon in the evening sky, what can you predict about its appearance a week later?",
+      "options": [
+        "It will be a waning gibbous.",
+        "It will be a full Moon.",
+        "It will still be a waxing crescent.",
+        "It will be a first quarter."
+      ],
+      "answer": 1,
+      "explanation": "A waxing crescent will progress to a full Moon in about two weeks, following the lunar cycle. The other options suggest phases that do not occur directly after a waxing crescent.",
+      "difficulty": 3,
+      "skillTag": "phases",
+      "topic": "Phases of the Moon",
+      "level": 3
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L3-5",
+      "type": "fill",
+      "prompt": "The phase of the Moon that comes directly after the ________ is the First Quarter Moon.",
+      "blanks": [
+        "New Moon"
+      ],
+      "answer": [
+        "New Moon"
+      ],
+      "explanation": "The First Quarter Moon follows the New Moon in the lunar cycle, marking a key transition in lunar visibility. Incorrect fills may suggest other phases that do not follow the New Moon directly.",
+      "difficulty": 3,
+      "skillTag": "lunar cycle",
+      "topic": "Phases of the Moon",
+      "level": 3
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L4-1",
+      "type": "mcq",
+      "prompt": "If the Moon is in its Waxing Gibbous phase, which of the following is true about the amount of sunlight it receives?",
+      "options": [
+        "More than half of its surface is illuminated.",
+        "Less than half of its surface is illuminated.",
+        "Only a crescent shape is visible.",
+        "It is completely dark."
+      ],
+      "answer": 0,
+      "explanation": "In the Waxing Gibbous phase, more than half of the Moon's surface is illuminated by sunlight, leading to its bulbous appearance. A Waxing Gibbous is not just a crescent; it is also not completely dark, which would describe a New Moon. Less than half illuminated would describe a Waxing Crescent.",
+      "difficulty": 4,
+      "skillTag": "Lunar Phases",
+      "misconceptions": [
+        null,
+        "Less than half of its surface is illuminated.",
+        "Only a crescent shape is visible.",
+        "It is completely dark."
+      ],
+      "topic": "Phases of the Moon",
+      "level": 4
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L4-2",
+      "type": "trueFalse",
+      "prompt": "The Moon's phases are caused by its position relative to the Earth and Sun.",
+      "answer": true,
+      "explanation": "The phases of the Moon are indeed due to its changing position relative to the Earth and Sun, which affects how much of the Moon's surface is illuminated. The misconception that the phases are caused by Earth's shadow would confuse the lunar and solar eclipses.",
+      "difficulty": 4,
+      "skillTag": "moon phases",
+      "misconceptions": [
+        null,
+        "They are caused by Earth's shadow on the Moon."
+      ],
+      "topic": "Phases of the Moon",
+      "level": 4
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L4-3",
+      "type": "mcq",
+      "prompt": "During a lunar eclipse, the Earth is positioned between the Sun and the Moon. Which phase is the Moon in during this event?",
+      "options": [
+        "New Moon",
+        "Full Moon",
+        "First Quarter",
+        "Last Quarter"
+      ],
+      "answer": 1,
+      "explanation": "A lunar eclipse occurs only during a Full Moon when the Earth is directly between the Sun and the Moon, blocking sunlight. A New Moon cannot cause this event as the Moon is between the Earth and the Sun at that time, resulting in no visible lunar surface. The First and Last Quarter phases do not align the Earth, Sun, and Moon in a way that allows for a lunar eclipse.",
+      "difficulty": 4,
+      "skillTag": "Lunar Phases",
+      "topic": "Phases of the Moon",
+      "level": 4
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L4-4",
+      "type": "trueFalse",
+      "prompt": "The Moon's phases are caused by the Earth's shadow falling on the Moon.",
+      "answer": false,
+      "explanation": "The Moon's phases result from the changing positions of the Earth, Moon, and Sun, not from the Earth's shadow. The Earth's shadow causes lunar eclipses, but phases occur without shadow influence. Some learners may confuse the two concepts.",
+      "difficulty": 4,
+      "skillTag": "Lunar Phases",
+      "topic": "Phases of the Moon",
+      "level": 4
+    },
+    {
+      "id": "hmq-phases-of-the-moon-L4-5",
+      "type": "fill",
+      "prompt": "The order of the Moon's phases begins with the New Moon, followed by the ___, then the Full Moon.",
+      "blanks": [
+        "First Quarter",
+        "Waxing Crescent"
+      ],
+      "answer": [
+        "Waxing Crescent",
+        "First Quarter"
+      ],
+      "explanation": "The sequence of the Moon's phases progresses from New Moon to Waxing Crescent, then to First Quarter, and finally to Full Moon. Recognizing the correct order is essential for understanding how the Moon's appearance changes over time.",
+      "difficulty": 4,
+      "skillTag": "Lunar Phases",
+      "topic": "Phases of the Moon",
+      "level": 4
+    }
+  ]
+}
